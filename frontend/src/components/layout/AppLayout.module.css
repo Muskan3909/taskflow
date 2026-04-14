@@ -1,0 +1,111 @@
+.shell { display: flex; flex-direction: column; height: 100vh; background: var(--n0); overflow: hidden; }
+
+/* TOP NAV */
+.topnav {
+  height: 50px; flex-shrink: 0;
+  background: var(--n1);
+  border-bottom: 0.5px solid var(--b1);
+  display: flex; align-items: center;
+  padding: 0 18px; gap: 10px; z-index: 20;
+}
+.logo { display: flex; align-items: center; gap: 9px; }
+.logoIcon {
+  width: 30px; height: 30px;
+  background: var(--ac-grad);
+  border-radius: 9px;
+  display: flex; align-items: center; justify-content: center;
+}
+.logoName { font-size: 15px; font-weight: 700; color: var(--ink); letter-spacing: -0.3px; }
+.vsep { width: 0.5px; height: 16px; background: var(--b1); margin: 0 2px; }
+.navRight { display: flex; align-items: center; gap: 9px; margin-left: auto; }
+.avatar {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--ac-grad);
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; cursor: default;
+  border: 2px solid var(--acd);
+}
+.signout {
+  font-size: 11px; color: var(--ink3);
+  background: var(--n2); border: 0.5px solid var(--b1);
+  border-radius: 6px; padding: 5px 10px; transition: color 0.15s;
+}
+.signout:hover { color: var(--ink2); }
+
+/* BODY */
+.body { display: flex; flex: 1; overflow: hidden; }
+
+/* ICON RAIL */
+.rail {
+  width: 50px; flex-shrink: 0;
+  background: var(--n1);
+  border-right: 0.5px solid var(--b1);
+  display: flex; flex-direction: column;
+  align-items: center; padding: 10px 0; gap: 3px;
+}
+.ri {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  background: none; border: none; color: var(--ink4);
+  transition: background 0.12s, color 0.12s;
+}
+.ri:hover { background: var(--n3); color: var(--ink3); }
+.riOn {
+  background: var(--acd) !important;
+  color: var(--act) !important;
+  border: 0.5px solid var(--b2);
+}
+.rdiv { width: 24px; height: 0.5px; background: var(--b1); margin: 5px 0; }
+
+/* CONTEXT PANEL */
+.cpanel {
+  width: 195px; flex-shrink: 0;
+  background: var(--n1);
+  border-right: 0.5px solid var(--b1);
+  overflow-y: auto;
+}
+.cpInner { padding: 12px 8px; }
+.cpSec {
+  font-size: 9px; font-weight: 700; color: var(--ink4);
+  text-transform: uppercase; letter-spacing: 0.9px;
+  padding: 0 7px; margin: 8px 0 5px;
+}
+.cpItem {
+  display: flex; align-items: center; gap: 7px;
+  padding: 6px 8px; border-radius: 8px;
+  font-size: 12px; color: var(--ink3);
+  background: none; border: none; width: 100%;
+  text-align: left; transition: background 0.12s, color 0.12s;
+  margin-bottom: 1px;
+}
+.cpItem:hover { background: var(--n3); color: var(--ink2); }
+.cpOn {
+  background: var(--acd) !important;
+  color: var(--act) !important;
+  font-weight: 600;
+  border: 0.5px solid var(--b2);
+}
+.cpDot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.cpNew {
+  margin: 12px 7px 0; padding: 8px; width: calc(100% - 14px);
+  background: var(--ac-grad); color: #fff; border: none;
+  border-radius: 8px; font-size: 11px; font-weight: 700;
+  text-align: center; transition: opacity 0.15s; cursor: pointer;
+}
+.cpNew:hover { opacity: 0.87; }
+.cpDiv { height: 0.5px; background: var(--b1); margin: 10px 7px; }
+.cpViewItem {
+  display: flex; align-items: center; gap: 7px;
+  padding: 5px 8px; border-radius: 7px;
+  font-size: 11px; color: var(--ink3);
+  background: none; border: none; width: 100%; text-align: left;
+  transition: background 0.12s; cursor: pointer;
+}
+.cpViewItem:hover { background: var(--n3); }
+.cpViewOn { background: var(--n3) !important; color: var(--ink2) !important; font-weight: 600; }
+
+/* MAIN */
+.main { flex: 1; overflow-y: auto; background: var(--n0); }
+
+/* Tooltip */
+.tooltip-wrap:hover .tooltip-label { opacity: 1 !important; }

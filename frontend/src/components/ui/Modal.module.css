@@ -1,0 +1,28 @@
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(4, 6, 20, 0.80);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 999; padding: 20px;
+  backdrop-filter: blur(2px);
+}
+.modal {
+  background: linear-gradient(160deg, #141d32, #0f1628);
+  border: 0.5px solid var(--b3);
+  border-radius: 18px; width: 100%; max-width: 430px;
+  padding: 24px; position: relative;
+  animation: slideIn 0.18s ease;
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-10px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.title { font-size: 16px; font-weight: 700; color: var(--ink); letter-spacing: -0.2px; }
+.close {
+  width: 26px; height: 26px; background: var(--n3);
+  border: 0.5px solid var(--b2); border-radius: 7px;
+  color: var(--ink3); font-size: 15px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.12s, color 0.12s;
+}
+.close:hover { background: var(--n4); color: var(--ink); }

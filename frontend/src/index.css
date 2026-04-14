@@ -1,0 +1,76 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* ── Neo-Dark Gradient Theme ── */
+  --n0: #060914;
+  --n1: #0a0f1e;
+  --n2: #0f1628;
+  --n3: #141d32;
+  --n4: #1a2540;
+  --n5: #1e2e50;
+  --b1: #1e293b;
+  --b2: #2a3a55;
+  --b3: #3a4f72;
+
+  /* Blue → Purple gradient accent */
+  --ac:        #2563eb;
+  --ac2:       #6366f1;
+  --ac3:       #8b5cf6;
+  --ac-grad:   linear-gradient(135deg, #2563eb, #6366f1, #8b5cf6);
+  --ac-grad2:  linear-gradient(90deg, #2563eb, #8b5cf6);
+  --acd:       #0f1e42;
+  --act:       #93c5fd;
+
+  /* Teal → Cyan accent */
+  --teal:      #0891b2;
+  --cyan:      #22d3ee;
+  --teal-grad: linear-gradient(90deg, #0891b2, #22d3ee);
+  --teald:     #082030;
+  --tealt:     #67e8f9;
+
+  /* Status */
+  --gr:  #22c55e;
+  --grd: #052e16;
+  --grt: #4ade80;
+  --am:  #facc15;
+  --amd: #1a1500;
+  --amt: #fde047;
+  --rd:  #dc2626;
+  --rdd: #1a0505;
+  --rdt: #f87171;
+
+  /* Text */
+  --ink:  #f1f5f9;
+  --ink2: #cbd5e1;
+  --ink3: #64748b;
+  --ink4: #334155;
+
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  font-family: var(--font);
+  background: var(--n0);
+  color: var(--ink2);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: var(--font); cursor: pointer; }
+input, select, textarea { font-family: var(--font); }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--n1); }
+::-webkit-scrollbar-thumb { background: var(--b2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--b3); }
+
+/* ── Focus ring ── */
+*:focus-visible {
+  outline: 2px solid var(--ac);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
