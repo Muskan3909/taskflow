@@ -334,8 +334,15 @@ function TaskCard({ task, userColorMap, onEdit, onStatusChange }: {
         >
           {STATUS_META[task.status].label}
         </span>
-        {task.due_date && <span className={s.due}>{task.due_date}</span>}
-      </div>
+{task.due_date && (() => {
+  const due = new Date(task.due_date)
+  const isOverdue = due < new Date() && task.status !== 'done'
+  return (
+    <span className={s.due} style={{ color: isOverdue ? '#fb7185' : undefined }}>
+      {due.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+    </span>
+  )
+})()}      </div>
       {task.assignee && (
         <div className={s.assigneeRow}>
           <div className={s.taskAv} style={{ background: userColorMap[task.assignee.id] || '#3b9eff' }}>
