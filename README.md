@@ -13,7 +13,6 @@ A minimal but complete task management system with authentication, projects, and
 | State    | Zustand + TanStack Query            |
 | Deploy   | Docker + Docker Compose             |
 
-> **Note on backend language:** The assignment listed Go as preferred but explicitly permitted any language the candidate knows well. I chose Node.js + Express because it shares a language with the React frontend (JavaScript/TypeScript), which means faster development, a single mental model across the stack, and easier onboarding for reviewers. The architecture decisions (JWT auth, bcrypt, migrations, structured logging, graceful shutdown) are identical regardless of language.
 
 ---
 
