@@ -218,3 +218,16 @@ taskflow/
             ├── BoardPage.tsx     # Kanban board with optimistic updates
             └── MyTasksPage.tsx
 ```
+## Screenshots
+
+| Login | Register |
+|---|---|
+| ![Login](screenshots/login.png) | ![Register](screenshots/newuser.png) |
+
+| New User Board | Kanban Board |
+|---|---|
+| ![New User Board](screenshots/nuserboard.png) | ![Board](screenshots/board.png) |
+
+| New Task | Project View |
+|---|---|
+| ![New Task](screenshots/newtask.png) | ![Project](screenshots/project.png) |
